@@ -4,9 +4,9 @@ Legs is a GPS tracking app for Android that records your outbound and return tri
 
 ## Download
 
-**[⬇ Download com.GuumboWerx.legs.apk (v4.0.0)](https://github.com/YOUR-ORG/YOUR-REPO/releases/download/v4.0.0/com.GuumboWerx.legs.apk)**
+👉 **[⬇ Download com.GuumboWerx.legs.apk (v4.0.0)](https://github.com/guumbo/Legs-Releases/releases/download/v4.0.0/com.GuumboWerx.legs.apk)**
 
-> Replace the link above with the actual release asset URL from the Releases page.
+*Or browse all versions on the [Releases page](https://github.com/guumbo/Legs-Releases/releases/)*
 
 ## Features
 
